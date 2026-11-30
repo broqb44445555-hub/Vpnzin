@@ -1,0 +1,8 @@
+{
+  "name": "AnajakVIP VPN Portal",
+  "description": "កម្មវិធីចែកចាយនិងភ្ជាប់ VPN AnajakVIP សម្រាប់ Metfone និង Cellcard — នាំចូល VLESS និង Subscription ស្វ័យប្រវត្តិទៅកាន់ Happ និង V2box។",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
