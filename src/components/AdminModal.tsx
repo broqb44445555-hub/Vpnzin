@@ -236,7 +236,7 @@ export function AdminModal({
                 </div>
                 <div className="min-w-0">
                   <h2 id="admin-modal-title" className="text-base font-bold text-[#F5F2EE] truncate">
-                    ផ្ទាំងគ្រប់គ្រង AnajakVIP Admin
+                    ផ្ទាំងគ្រប់គ្រង Sopheak VPN Admin
                   </h2>
                   <p className="text-xs text-[#9A9297] truncate">
                     {unlocked

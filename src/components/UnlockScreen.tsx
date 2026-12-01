@@ -86,8 +86,7 @@ export function UnlockScreen({
 
   const handleImportV2box = async () => {
     if (isBlocked) return;
-    const subName = payload.note?.trim() ? `AnajakVIP-${payload.note.trim()}` : 'AnajakVIP';
-    await triggerV2boxImport(payload.url, subName);
+    await triggerV2boxImport(payload.url, 'Sopheak VPN');
     consumeIfOneTime();
     onNotify('កំពុងនាំចូលការកំណត់ទៅកាន់កម្មវិធី V2box ស្វ័យប្រវត្តិ', 'success');
   };
@@ -108,7 +107,7 @@ export function UnlockScreen({
   const handleOpenQr = () => {
     if (isBlocked) return;
     onOpenQr(
-      payload.note?.trim() || 'AnajakVIP VPN Config',
+      payload.note?.trim() || 'Sopheak VPN Config',
       formatInfo.labelKm,
       payload.url.trim()
     );
@@ -148,10 +147,10 @@ export function UnlockScreen({
 
           <div className="min-w-0 flex-1">
             <p className="text-xs font-medium text-[#EAB308]">
-              AnajakVIP Smart Auto-Import
+              Sopheak VPN Smart Auto-Import
             </p>
             <h1 className="text-2xl sm:text-3xl font-bold text-[#F5F2EE] tracking-tight mt-1 text-balance leading-snug">
-              {payload.note?.trim() || 'កញ្ចប់ភ្ជាប់ AnajakVIP VPN'}
+              {payload.note?.trim() || 'កញ្ចប់ភ្ជាប់ Sopheak VPN'}
             </h1>
             <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-[#A19A9E] mt-2">
               <span>{formatInfo.labelKm}</span>
@@ -182,7 +181,7 @@ export function UnlockScreen({
             </h2>
             <p className="text-sm text-[#B3ACB0] max-w-md mx-auto leading-relaxed">
               {isExpired
-                ? 'រយៈពេលសុពលភាពនៃលីងភ្ជាប់នេះបានបញ្ចប់។ សូមទាក់ទងអ្នកគ្រប់គ្រង AnajakVIP ដើម្បីទទួលបានលីងថ្មី។'
+                ? 'រយៈពេលសុពលភាពនៃលីងភ្ជាប់នេះបានបញ្ចប់។ សូមទាក់ទងអ្នកគ្រប់គ្រង Sopheak VPN ដើម្បីទទួលបានលីងថ្មី។'
                 : 'លីងនេះត្រូវបានបើក និងនាំចូលរួចរាល់នៅលើឧបករណ៍នេះ។ សូមបើកកម្មវិធី Happ ឬ V2box របស់អ្នក ឬទាក់ទងអ្នកគ្រប់គ្រងដើម្បីស្នើសុំលីងថ្មី។'}
             </p>
             <div className="pt-2">
@@ -235,7 +234,7 @@ export function UnlockScreen({
                       ភ្ជាប់ទៅកាន់ V2box ស្វ័យប្រវត្តិ
                     </span>
                     <span className="block text-xs text-[#FDE68A]/75">
-                      Import to V2box · បញ្ចូល Subscription ឈ្មោះ AnajakVIP
+                      Import to V2box · បញ្ចូល Subscription ឈ្មោះ Sopheak VPN
                     </span>
                   </span>
                 </span>

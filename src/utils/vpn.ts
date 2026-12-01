@@ -9,8 +9,8 @@ export interface UnlockPayload {
   createdAt?: number;
 }
 
-const ADMIN_PIN_STORAGE_KEY = 'anajakvip_admin_pin_v1';
-const CONSUMED_TOKENS_KEY = 'anajakvip_consumed_tokens_v1';
+const ADMIN_PIN_STORAGE_KEY = 'sopheak_vpn_admin_pin_v1';
+const CONSUMED_TOKENS_KEY = 'sopheak_vpn_consumed_tokens_v1';
 export const DEFAULT_ADMIN_PIN = '1234';
 
 /**
@@ -157,11 +157,11 @@ export function buildHappDeepLink(rawPayloadUrl: string): string {
  * - Otherwise (raw vless://, vmess://, trojan://, multi-line nodes, or raw text), encode as
  *   Base64 data URI (`data:text/plain;base64,...`) and pass to `v2box://install-sub`.
  */
-export function buildV2boxDeepLink(rawPayloadUrl: string, profileName = 'AnajakVIP'): string {
+export function buildV2boxDeepLink(rawPayloadUrl: string, profileName = 'Sopheak VPN'): string {
   const trimmed = rawPayloadUrl.trim();
   const isHttpSub = /^https?:\/\//i.test(trimmed);
   const subUrl = isHttpSub ? trimmed : buildConfigDataUri(trimmed);
-  const safeName = profileName.trim() || 'AnajakVIP';
+  const safeName = profileName.trim() || 'Sopheak VPN';
   return `v2box://install-sub?url=${encodeURIComponent(subUrl)}&name=${encodeURIComponent(safeName)}`;
 }
 
@@ -182,7 +182,7 @@ export async function triggerHappImport(rawPayloadUrl: string): Promise<{ copied
  */
 export async function triggerV2boxImport(
   rawPayloadUrl: string,
-  profileName = 'AnajakVIP'
+  profileName = 'Sopheak VPN'
 ): Promise<{ copied: boolean; deepLink: string }> {
   const trimmed = rawPayloadUrl.trim();
   const copied = await copyToClipboard(trimmed);

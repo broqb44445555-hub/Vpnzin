@@ -21,7 +21,7 @@ export function ServerCard({ server, onNotify, onOpenQr }: ServerCardProps) {
   };
 
   const handleV2box = async () => {
-    const profileName = `AnajakVIP-${server.carrierLabelEn}-${server.countryEn}`;
+    const profileName = `Sopheak VPN - ${server.carrierLabelEn} ${server.countryEn}`;
     await triggerV2boxImport(server.vlessUrl, profileName);
     onNotify(
       `កំពុងនាំចូល ${server.name} (${server.carrierLabelEn}) ទៅកាន់កម្មវិធី V2box`,

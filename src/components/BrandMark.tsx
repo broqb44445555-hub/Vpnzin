@@ -13,17 +13,20 @@ export function BrandMark({ className = 'w-8 h-8' }: BrandMarkProps) {
     >
       <path
         d="M18 2.5L31.5 8.2V17.6C31.5 25.4 25.7 31.4 18 33.5C10.3 31.4 4.5 25.4 4.5 17.6V8.2L18 2.5Z"
-        fill="url(#anajakShieldGrad)"
-        stroke="url(#anajakGoldStroke)"
+        fill="url(#sopheakShieldGrad)"
+        stroke="url(#sopheakGoldStroke)"
         strokeWidth="1.5"
       />
       <path
-        d="M18 8.5L24.5 24.5H21.2L19.8 20.8H16.2L14.8 24.5H11.5L18 8.5ZM18 14.1L16.9 17.8H19.1L18 14.1Z"
-        fill="#FEF3C7"
+        d="M22.5 13C22.5 11.2 20.6 10 18 10C15.3 10 13.5 11.3 13.5 13.2C13.5 15.2 15.2 16.1 18.2 16.9C21.3 17.7 23 18.8 23 21.2C23 23.4 20.9 25 18 25C15.1 25 13.2 23.6 13 21.6"
+        stroke="#FEF3C7"
+        strokeWidth="2.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
       />
       <defs>
         <linearGradient
-          id="anajakShieldGrad"
+          id="sopheakShieldGrad"
           x1="4.5"
           y1="2.5"
           x2="31.5"
@@ -35,7 +38,7 @@ export function BrandMark({ className = 'w-8 h-8' }: BrandMarkProps) {
           <stop offset="1" stopColor="#450A0A" />
         </linearGradient>
         <linearGradient
-          id="anajakGoldStroke"
+          id="sopheakGoldStroke"
           x1="4.5"
           y1="2.5"
           x2="31.5"

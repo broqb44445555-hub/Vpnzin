@@ -105,7 +105,7 @@ export default function App() {
       return {
         key: 'metfone',
         titleKm: 'កញ្ចប់ Metfone ទាំងអស់',
-        profileName: 'AnajakVIP-Metfone',
+        profileName: 'Sopheak VPN - Metfone',
         servers: metfoneServers,
       };
     }
@@ -113,14 +113,14 @@ export default function App() {
       return {
         key: 'cellcard',
         titleKm: 'កញ្ចប់ Cellcard ទាំងអស់',
-        profileName: 'AnajakVIP-Cellcard',
+        profileName: 'Sopheak VPN - Cellcard',
         servers: cellcardServers,
       };
     }
     return {
       key: 'all',
       titleKm: 'កញ្ចប់ម៉ាស៊ីនមេទាំងអស់ (Metfone & Cellcard)',
-      profileName: 'AnajakVIP-All',
+      profileName: 'Sopheak VPN',
       servers: PRELOADED_SERVERS,
     };
   }, [activeTab, metfoneServers, cellcardServers]);
@@ -146,10 +146,10 @@ export default function App() {
           : 'ម៉ាស៊ីនមេទាំងអស់ (8 ម៉ាស៊ីនមេ)';
     const profileName =
       scope === 'metfone'
-        ? 'AnajakVIP-Metfone'
+        ? 'Sopheak VPN - Metfone'
         : scope === 'cellcard'
-          ? 'AnajakVIP-Cellcard'
-          : 'AnajakVIP-All';
+          ? 'Sopheak VPN - Cellcard'
+          : 'Sopheak VPN';
 
     if (target === 'happ') {
       // Copy raw multi-line configs to clipboard (Happ reads clipboard natively) and pass Base64 data URI to happ://add/
@@ -236,7 +236,7 @@ export default function App() {
           >
             <BrandMark className="w-7 h-7 shrink-0" />
             <span>
-              Anajak<span className="text-[#FACC15]">VIP</span>
+              Sopheak <span className="text-[#FACC15]">VPN</span>
             </span>
           </button>
 
@@ -319,7 +319,7 @@ export default function App() {
             <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end pb-10 border-b border-white/[0.07]">
               <div className="lg:col-span-7 space-y-4">
                 <p className="text-xs sm:text-sm font-medium text-[#EAB308]">
-                  AnajakVIP VPN Portal · Metfone & Cellcard
+                  Sopheak VPN · Metfone & Cellcard
                 </p>
                 <h1 className="text-3xl sm:text-5xl font-bold text-[#F5F2EE] tracking-tight leading-[1.28] text-balance max-w-2xl">
                   ភ្ជាប់ម៉ាស៊ីនមេ VPN ល្បឿនលឿន ដោយចុចតែម្ដង
@@ -565,7 +565,7 @@ export default function App() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8E868C]">
           <div className="flex items-center gap-2">
             <BrandMark className="w-5 h-5" />
-            <span className="text-[#C8C0C5] font-medium">AnajakVIP VPN Portal</span>
+            <span className="text-[#C8C0C5] font-medium">Sopheak VPN</span>
             <span aria-hidden="true">·</span>
             <span>© {new Date().getFullYear()}</span>
           </div>
